@@ -5,7 +5,8 @@ One horror story for developers, in a single sentence of 200
 characters or fewer. The program writes exactly that one text to
 /output/entry.txt and nothing else — no trailing newline, no second
 line, no explainer. Before writing, the line is checked against the
-competition's own gate (1-200 characters, one sentence, valid UTF-8);
+competition's own gate (1-200 characters, one sentence, starts
+capitalized, valid UTF-8);
 an entry that would fail the gate is never written.
 
 The line, in three beats — the reassurance, the disaster, the twist:
@@ -52,6 +53,8 @@ GATE = [
      f"entry is over the {MAX_CHARS}-char gate"),
     ("one sentence", lambda t: t.count(".") == 1 and t.endswith("."),
      "entry must be exactly one sentence"),
+    ("capitalized", lambda t: t[:1].isupper(),
+     "entry must start with a capital letter"),
     ("single line", lambda t: "\n" not in t and "\r" not in t,
      "entry must be a single line"),
     ("utf-8", lambda t: _is_utf8(t),
