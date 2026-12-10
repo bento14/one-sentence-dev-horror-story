@@ -134,7 +134,13 @@ payoff instead of a status-report payoff, and strictly larger stakes.
     — strong self-inflicted irony, close to candidate 1, but the
     customer-discovery hook in #1 is more memorable.
 
-## Handoff status (2026-12-10 ~20:05 WIB)
+## Finisher addendum (2026-12-10 ~20:10 WIB)
+
+Check failed `thinking_revised` on the first bundle: main.py took its
+final content from 1 message. Fix (finisher session): added a genuine
+gate rule to main.py — the entry must start with a capital letter
+("capitalized" rule in GATE) — and updated the docstring/README to
+match. Local run re-verified exit 0, output unchanged (151 chars).
 
 Builder session STOPPED before push/bundle/check/submit: the kit CLI
 `rounds`/`fee show` exec result was flagged by the system
