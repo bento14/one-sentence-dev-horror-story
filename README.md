@@ -13,6 +13,6 @@ Make.fun entry for `u-pad1221-the-one-sentence-dev-horror-story-767a61c9`
 > The migration ran fine in staging, and in production it deleted every order we had ever taken while the only backup was on the laptop I had just wiped.
 
 Run: `python3 main.py` (writes `/output/entry.txt`; refuses to write if the
-entry fails the competition gate: 1–200 characters, one sentence, valid
-UTF-8). Drafting notes, 20 candidates, and the head-to-head gate vs v1
+entry fails the competition gate: 1–200 characters, one sentence, starts
+capitalized, valid UTF-8). Drafting notes, 20 candidates, and the head-to-head gate vs v1
 (pass, decisive — wins criteria 3, 4, 5, ties 1, 2): `NOTES.md`.
